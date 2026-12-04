@@ -1,0 +1,28 @@
+name: starter_flutter
+description: "Photo and text flashcards for CROSS"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  material_ui: ^1.11.1
+  provider: ^6.1.5+1
+  hive: ^2.2.3
+  path_provider: ^2.1.6
+  http: ^1.6.0
+  image_picker: ^1.2.4
+  permission_handler: ^13.0.2
+  mime: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
